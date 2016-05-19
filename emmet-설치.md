@@ -1,6 +1,6 @@
-[설치](http://emmet.io/)
+[설치](http://blog.naver.com/thoutbox/220064770460)
 
 
 ***
-* 설치 링크 접속한 후 Download 한다. 
-* 무조건 Next 클릭한다.
+* 설치 링크 접속한다.
+* 나와있는 가이드대로 따라한다.
